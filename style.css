@@ -1,0 +1,18 @@
+table{
+  border: 2px rgba(102, 112, 132, 1) solid;
+}
+
+table button{
+  width: 50px;
+  height: 50px;
+}
+
+.display-input{
+  border: 3px rgb(117, 137, 178, 0.6) solid;
+}
+
+.display-input p{
+  margin: 0;
+  padding: 5px;
+  height: 150px;
+}
